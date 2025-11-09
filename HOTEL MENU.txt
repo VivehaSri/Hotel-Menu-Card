@@ -1,0 +1,90 @@
+
+
+import java.util.*;
+
+class HotelMenuFunctions {
+
+    static Scanner sc = new Scanner(System.in);
+
+    public static void main(String args[]) {
+
+        System.out.println("----- MAIN MENU -----");
+        System.out.println("1. Fried Rice");
+        System.out.println("2. Fried Noodles");
+        System.out.println("3. Sides");
+        System.out.print("Enter your choice: ");
+        int choice = sc.nextInt();
+
+        int price = 0;
+
+        switch(choice) {
+
+            case 1: price = friedRice(); break;
+            case 2: price = friedNoodles(); break;
+            case 3: price = sides(); break;
+            default:
+                System.out.println("Invalid");
+                System.exit(0);
+        }
+
+        System.out.print("How many plates? ");
+        int plates = sc.nextInt();
+
+        int total = price * plates;
+
+        System.out.println("Your total amount = " + total);
+        System.out.println("WELCOME");
+    }
+
+
+    // ---------- FUNCTIONS --------------
+
+    static int friedRice() {
+        System.out.println("---- FRIED RICE ----");
+        System.out.println("1. Veg Fried Rice (70)");
+        System.out.println("2. Chicken Fried Rice (110)");
+        System.out.println("3. Egg Fried Rice (90)");
+        System.out.print("Enter your choice: ");
+        int ch = sc.nextInt();
+
+        switch(ch) {
+            case 1: return 70;
+            case 2: return 110;
+            case 3: return 90;
+            default: return 0;
+        }
+    }
+
+    static int friedNoodles() {
+        System.out.println("---- FRIED NOODLES ----");
+        System.out.println("1. Veg Noodles (70)");
+        System.out.println("2. Chicken Noodles (110)");
+        System.out.println("3. Egg Noodles (90)");
+        System.out.print("Enter your choice: ");
+        int ch = sc.nextInt();
+
+        switch(ch) {
+            case 1: return 70;
+            case 2: return 110;
+            case 3: return 90;
+            default: return 0;
+        }
+    }
+
+    static int sides() {
+        System.out.println("---- SIDES ----");
+        System.out.println("1. Gobi 65 (80)");
+        System.out.println("2. Chicken 65 (140)");
+        System.out.println("3. Manchurian (100)");
+        System.out.print("Enter your choice: ");
+        int ch = sc.nextInt();
+
+        switch(ch) {
+            case 1: return 80;
+            case 2: return 140;
+            case 3: return 100;
+            default: return 0;
+        }
+    }
+
+}
